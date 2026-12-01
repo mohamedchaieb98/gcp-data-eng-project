@@ -4,3 +4,4 @@ arget/
 *.class 
 .DS_Store 
 JDD_SEPHORA
+target/
