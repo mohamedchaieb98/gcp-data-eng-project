@@ -1,0 +1,1211 @@
+[ {
+  "id" : 1,
+  "nom" : "Sephora Paris Champs-Elysees",
+  "adresse" : "65 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 260,
+  "dateOuverture" : "2022-10-20",
+  "statut" : "OUVERT",
+  "nbEmployes" : 36
+}, {
+  "id" : 2,
+  "nom" : "Sephora Paris Rivoli",
+  "adresse" : "184 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 492,
+  "dateOuverture" : "2021-07-14",
+  "statut" : "OUVERT",
+  "nbEmployes" : 62
+}, {
+  "id" : 3,
+  "nom" : "Sephora Paris Haussmann",
+  "adresse" : "184 Place Centrale",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 296,
+  "dateOuverture" : "2008-01-17",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 12
+}, {
+  "id" : 4,
+  "nom" : "Sephora Paris Bercy",
+  "adresse" : "41 Rue du Commerce",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 494,
+  "dateOuverture" : "1998-02-18",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 83
+}, {
+  "id" : 5,
+  "nom" : "Sephora La Defense",
+  "adresse" : "245 Rue du Commerce",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 501,
+  "dateOuverture" : "2002-09-02",
+  "statut" : "OUVERT",
+  "nbEmployes" : 67
+}, {
+  "id" : 6,
+  "nom" : "Sephora Versailles",
+  "adresse" : "212 Main Road",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 296,
+  "dateOuverture" : "2006-04-18",
+  "statut" : "OUVERT",
+  "nbEmployes" : 25
+}, {
+  "id" : 7,
+  "nom" : "Sephora Creteil Soleil",
+  "adresse" : "214 Rue du Commerce",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 420,
+  "dateOuverture" : "2002-06-13",
+  "statut" : "OUVERT",
+  "nbEmployes" : 55
+}, {
+  "id" : 8,
+  "nom" : "Sephora Velizy 2",
+  "adresse" : "75 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 504,
+  "dateOuverture" : "2007-03-20",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 81
+}, {
+  "id" : 9,
+  "nom" : "Sephora Rosny 2",
+  "adresse" : "43 Main Road",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 115,
+  "dateOuverture" : "2011-10-01",
+  "statut" : "OUVERT",
+  "nbEmployes" : 30
+}, {
+  "id" : 10,
+  "nom" : "Sephora Parly 2",
+  "adresse" : "18 Galerie Marchande",
+  "pays" : "FR",
+  "region" : "Ile-de-France",
+  "surface" : 236,
+  "dateOuverture" : "2004-09-07",
+  "statut" : "OUVERT",
+  "nbEmployes" : 34
+}, {
+  "id" : 11,
+  "nom" : "Sephora Marseille Vieux-Port",
+  "adresse" : "25 Place Centrale",
+  "pays" : "FR",
+  "region" : "PACA",
+  "surface" : 473,
+  "dateOuverture" : "2003-01-23",
+  "statut" : "OUVERT",
+  "nbEmployes" : 13
+}, {
+  "id" : 12,
+  "nom" : "Sephora Marseille Terrasses du Port",
+  "adresse" : "240 Passage des Arts",
+  "pays" : "FR",
+  "region" : "PACA",
+  "surface" : 506,
+  "dateOuverture" : "2024-11-22",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 14
+}, {
+  "id" : 13,
+  "nom" : "Sephora Nice Massena",
+  "adresse" : "119 Main Road",
+  "pays" : "FR",
+  "region" : "PACA",
+  "surface" : 619,
+  "dateOuverture" : "2005-03-25",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 65
+}, {
+  "id" : 14,
+  "nom" : "Sephora Cannes Croisette",
+  "adresse" : "178 Place Centrale",
+  "pays" : "FR",
+  "region" : "PACA",
+  "surface" : 620,
+  "dateOuverture" : "2007-01-25",
+  "statut" : "OUVERT",
+  "nbEmployes" : 82
+}, {
+  "id" : 15,
+  "nom" : "Sephora Aix-en-Provence",
+  "adresse" : "120 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "PACA",
+  "surface" : 88,
+  "dateOuverture" : "2023-04-28",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 75
+}, {
+  "id" : 16,
+  "nom" : "Sephora Toulon Grand Var",
+  "adresse" : "29 Main Road",
+  "pays" : "FR",
+  "region" : "PACA",
+  "surface" : 161,
+  "dateOuverture" : "2009-08-01",
+  "statut" : "OUVERT",
+  "nbEmployes" : 7
+}, {
+  "id" : 17,
+  "nom" : "Sephora Avignon Cap Sud",
+  "adresse" : "60 Main Road",
+  "pays" : "FR",
+  "region" : "PACA",
+  "surface" : 509,
+  "dateOuverture" : "2010-08-22",
+  "statut" : "OUVERT",
+  "nbEmployes" : 40
+}, {
+  "id" : 18,
+  "nom" : "Sephora Lyon Part-Dieu",
+  "adresse" : "28 Boulevard Principal",
+  "pays" : "FR",
+  "region" : "Auvergne-Rhone-Alpes",
+  "surface" : 512,
+  "dateOuverture" : "1998-09-04",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 8
+}, {
+  "id" : 19,
+  "nom" : "Sephora Lyon Confluence",
+  "adresse" : "160 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Auvergne-Rhone-Alpes",
+  "surface" : 357,
+  "dateOuverture" : "2000-05-21",
+  "statut" : "OUVERT",
+  "nbEmployes" : 55
+}, {
+  "id" : 20,
+  "nom" : "Sephora Grenoble Grand Place",
+  "adresse" : "152 Passage des Arts",
+  "pays" : "FR",
+  "region" : "Auvergne-Rhone-Alpes",
+  "surface" : 387,
+  "dateOuverture" : "2019-11-09",
+  "statut" : "OUVERT",
+  "nbEmployes" : 15
+}, {
+  "id" : 21,
+  "nom" : "Sephora Saint-Etienne Centre",
+  "adresse" : "191 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Auvergne-Rhone-Alpes",
+  "surface" : 107,
+  "dateOuverture" : "2023-02-14",
+  "statut" : "OUVERT",
+  "nbEmployes" : 70
+}, {
+  "id" : 22,
+  "nom" : "Sephora Bordeaux Sainte-Catherine Flagship",
+  "adresse" : "236 Passage des Arts",
+  "pays" : "FR",
+  "region" : "Auvergne-Rhone-Alpes",
+  "surface" : 580,
+  "dateOuverture" : "2015-01-22",
+  "statut" : "OUVERT",
+  "nbEmployes" : 5
+}, {
+  "id" : 23,
+  "nom" : "Sephora Annecy Courier",
+  "adresse" : "96 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Auvergne-Rhone-Alpes",
+  "surface" : 388,
+  "dateOuverture" : "2016-02-06",
+  "statut" : "OUVERT",
+  "nbEmployes" : 44
+}, {
+  "id" : 24,
+  "nom" : "Sephora Bordeaux Sainte-Catherine",
+  "adresse" : "41 High Street",
+  "pays" : "FR",
+  "region" : "Nouvelle-Aquitaine",
+  "surface" : 601,
+  "dateOuverture" : "2018-11-24",
+  "statut" : "OUVERT",
+  "nbEmployes" : 42
+}, {
+  "id" : 25,
+  "nom" : "Sephora Bordeaux Lac",
+  "adresse" : "196 Galerie Marchande",
+  "pays" : "FR",
+  "region" : "Nouvelle-Aquitaine",
+  "surface" : 595,
+  "dateOuverture" : "2015-03-04",
+  "statut" : "OUVERT",
+  "nbEmployes" : 44
+}, {
+  "id" : 26,
+  "nom" : "Sephora Limoges Centre",
+  "adresse" : "63 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Nouvelle-Aquitaine",
+  "surface" : 602,
+  "dateOuverture" : "2016-01-09",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 55
+}, {
+  "id" : 27,
+  "nom" : "Sephora Pau Quartier Libre",
+  "adresse" : "211 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Nouvelle-Aquitaine",
+  "surface" : 222,
+  "dateOuverture" : "2016-05-24",
+  "statut" : "OUVERT",
+  "nbEmployes" : 60
+}, {
+  "id" : 28,
+  "nom" : "Sephora La Rochelle Les Minimes",
+  "adresse" : "208 Boulevard Principal",
+  "pays" : "FR",
+  "region" : "Nouvelle-Aquitaine",
+  "surface" : 180,
+  "dateOuverture" : "2015-02-16",
+  "statut" : "OUVERT",
+  "nbEmployes" : 30
+}, {
+  "id" : 29,
+  "nom" : "Sephora Toulouse Capitole",
+  "adresse" : "1 Place Centrale",
+  "pays" : "FR",
+  "region" : "Occitanie",
+  "surface" : 534,
+  "dateOuverture" : "2001-05-06",
+  "statut" : "OUVERT",
+  "nbEmployes" : 70
+}, {
+  "id" : 30,
+  "nom" : "Sephora Toulouse Blagnac",
+  "adresse" : "56 Passage des Arts",
+  "pays" : "FR",
+  "region" : "Occitanie",
+  "surface" : 525,
+  "dateOuverture" : "1998-10-24",
+  "statut" : "OUVERT",
+  "nbEmployes" : 12
+}, {
+  "id" : 31,
+  "nom" : "Sephora Montpellier Odysseum",
+  "adresse" : "241 Passage des Arts",
+  "pays" : "FR",
+  "region" : "Occitanie",
+  "surface" : 116,
+  "dateOuverture" : "2008-03-10",
+  "statut" : "OUVERT",
+  "nbEmployes" : 71
+}, {
+  "id" : 32,
+  "nom" : "Sephora Perpignan Polygone",
+  "adresse" : "138 Boulevard Principal",
+  "pays" : "FR",
+  "region" : "Occitanie",
+  "surface" : 172,
+  "dateOuverture" : "1998-12-28",
+  "statut" : "OUVERT",
+  "nbEmployes" : 17
+}, {
+  "id" : 33,
+  "nom" : "Sephora Nimes Ville Active",
+  "adresse" : "61 Rue du Commerce",
+  "pays" : "FR",
+  "region" : "Occitanie",
+  "surface" : 304,
+  "dateOuverture" : "2021-01-24",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 6
+}, {
+  "id" : 34,
+  "nom" : "Sephora Lille Euralille",
+  "adresse" : "142 Main Road",
+  "pays" : "FR",
+  "region" : "Hauts-de-France",
+  "surface" : 241,
+  "dateOuverture" : "2013-05-28",
+  "statut" : "OUVERT",
+  "nbEmployes" : 80
+}, {
+  "id" : 35,
+  "nom" : "Sephora Lille Grand Place",
+  "adresse" : "154 Boulevard Principal",
+  "pays" : "FR",
+  "region" : "Hauts-de-France",
+  "surface" : 422,
+  "dateOuverture" : "2015-08-17",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 15
+}, {
+  "id" : 36,
+  "nom" : "Sephora Amiens Glisy",
+  "adresse" : "127 Passage des Arts",
+  "pays" : "FR",
+  "region" : "Hauts-de-France",
+  "surface" : 480,
+  "dateOuverture" : "2002-05-22",
+  "statut" : "OUVERT",
+  "nbEmployes" : 16
+}, {
+  "id" : 37,
+  "nom" : "Sephora Valenciennes Place d'Armes",
+  "adresse" : "54 High Street",
+  "pays" : "FR",
+  "region" : "Hauts-de-France",
+  "surface" : 441,
+  "dateOuverture" : "2003-08-25",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 30
+}, {
+  "id" : 38,
+  "nom" : "Sephora Strasbourg Place Kleber",
+  "adresse" : "35 Galerie Marchande",
+  "pays" : "FR",
+  "region" : "Grand-Est",
+  "surface" : 150,
+  "dateOuverture" : "2012-10-13",
+  "statut" : "OUVERT",
+  "nbEmployes" : 11
+}, {
+  "id" : 39,
+  "nom" : "Sephora Strasbourg Rivetoile",
+  "adresse" : "214 Rue du Commerce",
+  "pays" : "FR",
+  "region" : "Grand-Est",
+  "surface" : 100,
+  "dateOuverture" : "2009-05-28",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 66
+}, {
+  "id" : 40,
+  "nom" : "Sephora Metz Saint-Jacques",
+  "adresse" : "249 Place Centrale",
+  "pays" : "FR",
+  "region" : "Grand-Est",
+  "surface" : 494,
+  "dateOuverture" : "2024-01-24",
+  "statut" : "OUVERT",
+  "nbEmployes" : 79
+}, {
+  "id" : 41,
+  "nom" : "Sephora Nancy Saint-Sebastien",
+  "adresse" : "246 High Street",
+  "pays" : "FR",
+  "region" : "Grand-Est",
+  "surface" : 370,
+  "dateOuverture" : "2013-07-01",
+  "statut" : "OUVERT",
+  "nbEmployes" : 78
+}, {
+  "id" : 42,
+  "nom" : "Sephora Reims Thillois",
+  "adresse" : "7 Main Road",
+  "pays" : "FR",
+  "region" : "Grand-Est",
+  "surface" : 400,
+  "dateOuverture" : "2015-03-18",
+  "statut" : "OUVERT",
+  "nbEmployes" : 54
+}, {
+  "id" : 43,
+  "nom" : "Sephora Rennes Alma",
+  "adresse" : "101 Rue du Commerce",
+  "pays" : "FR",
+  "region" : "Bretagne",
+  "surface" : 527,
+  "dateOuverture" : "2018-09-01",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 63
+}, {
+  "id" : 44,
+  "nom" : "Sephora Brest Jean Jaures",
+  "adresse" : "52 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Bretagne",
+  "surface" : 434,
+  "dateOuverture" : "2012-05-24",
+  "statut" : "OUVERT",
+  "nbEmployes" : 55
+}, {
+  "id" : 46,
+  "nom" : "Sephora Saint-Malo Grand Quartier",
+  "adresse" : "66 Main Road",
+  "pays" : "FR",
+  "region" : "Bretagne",
+  "surface" : 273,
+  "dateOuverture" : "2012-07-22",
+  "statut" : "OUVERT",
+  "nbEmployes" : 22
+}, {
+  "id" : 47,
+  "nom" : "Sephora Rouen Grands Quais",
+  "adresse" : "40 Avenue de la Republique",
+  "pays" : "FR",
+  "region" : "Normandie",
+  "surface" : 491,
+  "dateOuverture" : "2015-11-09",
+  "statut" : "OUVERT",
+  "nbEmployes" : 25
+}, {
+  "id" : 48,
+  "nom" : "Sephora Caen Cote de Nacre",
+  "adresse" : "122 High Street",
+  "pays" : "FR",
+  "region" : "Normandie",
+  "surface" : 267,
+  "dateOuverture" : "2020-02-01",
+  "statut" : "OUVERT",
+  "nbEmployes" : 58
+}, {
+  "id" : 49,
+  "nom" : "Sephora Le Havre Docks Vauban",
+  "adresse" : "183 Boulevard Principal",
+  "pays" : "FR",
+  "region" : "Normandie",
+  "surface" : 335,
+  "dateOuverture" : "2007-08-03",
+  "statut" : "OUVERT",
+  "nbEmployes" : 33
+}, {
+  "id" : 50,
+  "nom" : "Sephora Nantes Atlantis",
+  "adresse" : "19 Galerie Marchande",
+  "pays" : "FR",
+  "region" : "Pays de la Loire",
+  "surface" : 144,
+  "dateOuverture" : "2016-02-16",
+  "statut" : "OUVERT",
+  "nbEmployes" : 71
+}, {
+  "id" : 51,
+  "nom" : "Sephora Nantes Graslin",
+  "adresse" : "33 Place Centrale",
+  "pays" : "FR",
+  "region" : "Pays de la Loire",
+  "surface" : 334,
+  "dateOuverture" : "2017-02-03",
+  "statut" : "OUVERT",
+  "nbEmployes" : 49
+}, {
+  "id" : 52,
+  "nom" : "Sephora Angers Atoll",
+  "adresse" : "63 Galerie Marchande",
+  "pays" : "FR",
+  "region" : "Pays de la Loire",
+  "surface" : 180,
+  "dateOuverture" : "2013-10-14",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 69
+}, {
+  "id" : 53,
+  "nom" : "Sephora Le Mans Centre",
+  "adresse" : "184 Place Centrale",
+  "pays" : "FR",
+  "region" : "Pays de la Loire",
+  "surface" : 469,
+  "dateOuverture" : "2014-09-05",
+  "statut" : "OUVERT",
+  "nbEmployes" : 49
+}, {
+  "id" : 54,
+  "nom" : "Sephora Barcelona Passeig de Gracia",
+  "adresse" : "130 Galerie Marchande",
+  "pays" : "ES",
+  "region" : "Cataluna",
+  "surface" : 455,
+  "dateOuverture" : "1998-11-19",
+  "statut" : "OUVERT",
+  "nbEmployes" : 5
+}, {
+  "id" : 55,
+  "nom" : "Sephora Barcelona La Rambla",
+  "adresse" : "185 Boulevard Principal",
+  "pays" : "ES",
+  "region" : "Cataluna",
+  "surface" : 175,
+  "dateOuverture" : "2012-07-04",
+  "statut" : "OUVERT",
+  "nbEmployes" : 46
+}, {
+  "id" : 56,
+  "nom" : "Sephora Madrid Gran Via",
+  "adresse" : "45 Place Centrale",
+  "pays" : "ES",
+  "region" : "Madrid",
+  "surface" : 91,
+  "dateOuverture" : "2016-12-22",
+  "statut" : "OUVERT",
+  "nbEmployes" : 56
+}, {
+  "id" : 57,
+  "nom" : "Sephora Madrid Xanadu",
+  "adresse" : "210 Boulevard Principal",
+  "pays" : "ES",
+  "region" : "Madrid",
+  "surface" : 308,
+  "dateOuverture" : "2009-01-11",
+  "statut" : "OUVERT",
+  "nbEmployes" : 14
+}, {
+  "id" : 58,
+  "nom" : "Sephora Sevilla Nervion",
+  "adresse" : "167 Main Road",
+  "pays" : "ES",
+  "region" : "Andalucia",
+  "surface" : 201,
+  "dateOuverture" : "2016-02-15",
+  "statut" : "OUVERT",
+  "nbEmployes" : 25
+}, {
+  "id" : 59,
+  "nom" : "Sephora Malaga Larios",
+  "adresse" : "148 Rue du Commerce",
+  "pays" : "ES",
+  "region" : "Andalucia",
+  "surface" : 480,
+  "dateOuverture" : "2023-10-13",
+  "statut" : "OUVERT",
+  "nbEmployes" : 57
+}, {
+  "id" : 60,
+  "nom" : "Sephora Valencia Colon",
+  "adresse" : "221 Boulevard Principal",
+  "pays" : "ES",
+  "region" : "Valencia",
+  "surface" : 342,
+  "dateOuverture" : "2016-10-21",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 76
+}, {
+  "id" : 61,
+  "nom" : "Sephora Bilbao Gran Via",
+  "adresse" : "14 High Street",
+  "pays" : "ES",
+  "region" : "Pais Vasco",
+  "surface" : 307,
+  "dateOuverture" : "2005-02-20",
+  "statut" : "OUVERT",
+  "nbEmployes" : 39
+}, {
+  "id" : 62,
+  "nom" : "Sephora Milano Duomo",
+  "adresse" : "250 Passage des Arts",
+  "pays" : "IT",
+  "region" : "Lombardia",
+  "surface" : 633,
+  "dateOuverture" : "1998-05-26",
+  "statut" : "OUVERT",
+  "nbEmployes" : 61
+}, {
+  "id" : 63,
+  "nom" : "Sephora Milano Vittorio Emanuele",
+  "adresse" : "162 Main Road",
+  "pays" : "IT",
+  "region" : "Lombardia",
+  "surface" : 628,
+  "dateOuverture" : "2006-06-20",
+  "statut" : "OUVERT",
+  "nbEmployes" : 17
+}, {
+  "id" : 64,
+  "nom" : "Sephora Roma Via del Corso",
+  "adresse" : "38 Passage des Arts",
+  "pays" : "IT",
+  "region" : "Lazio",
+  "surface" : 255,
+  "dateOuverture" : "2002-02-18",
+  "statut" : "OUVERT",
+  "nbEmployes" : 9
+}, {
+  "id" : 65,
+  "nom" : "Sephora Roma Termini",
+  "adresse" : "160 Boulevard Principal",
+  "pays" : "IT",
+  "region" : "Lazio",
+  "surface" : 272,
+  "dateOuverture" : "2000-03-27",
+  "statut" : "OUVERT",
+  "nbEmployes" : 34
+}, {
+  "id" : 66,
+  "nom" : "Sephora Firenze Via Calzaiuoli",
+  "adresse" : "57 Passage des Arts",
+  "pays" : "IT",
+  "region" : "Toscana",
+  "surface" : 609,
+  "dateOuverture" : "2020-02-28",
+  "statut" : "OUVERT",
+  "nbEmployes" : 70
+}, {
+  "id" : 67,
+  "nom" : "Sephora Napoli Via Toledo",
+  "adresse" : "54 Galerie Marchande",
+  "pays" : "IT",
+  "region" : "Campania",
+  "surface" : 617,
+  "dateOuverture" : "2018-02-24",
+  "statut" : "OUVERT",
+  "nbEmployes" : 79
+}, {
+  "id" : 68,
+  "nom" : "Sephora Venezia San Marco",
+  "adresse" : "147 Place Centrale",
+  "pays" : "IT",
+  "region" : "Veneto",
+  "surface" : 388,
+  "dateOuverture" : "2006-12-03",
+  "statut" : "OUVERT",
+  "nbEmployes" : 49
+}, {
+  "id" : 69,
+  "nom" : "Sephora Munchen Kaufingerstrasse",
+  "adresse" : "216 Place Centrale",
+  "pays" : "DE",
+  "region" : "Bayern",
+  "surface" : 531,
+  "dateOuverture" : "2012-08-18",
+  "statut" : "OUVERT",
+  "nbEmployes" : 18
+}, {
+  "id" : 70,
+  "nom" : "Sephora Munchen Riem Arcaden",
+  "adresse" : "244 Passage des Arts",
+  "pays" : "DE",
+  "region" : "Bayern",
+  "surface" : 209,
+  "dateOuverture" : "2019-07-26",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 58
+}, {
+  "id" : 71,
+  "nom" : "Sephora Berlin Kurfurstendamm",
+  "adresse" : "156 Passage des Arts",
+  "pays" : "DE",
+  "region" : "Berlin",
+  "surface" : 419,
+  "dateOuverture" : "2023-12-26",
+  "statut" : "OUVERT",
+  "nbEmployes" : 56
+}, {
+  "id" : 72,
+  "nom" : "Sephora Berlin Alexanderplatz",
+  "adresse" : "103 Boulevard Principal",
+  "pays" : "DE",
+  "region" : "Berlin",
+  "surface" : 641,
+  "dateOuverture" : "2001-07-13",
+  "statut" : "OUVERT",
+  "nbEmployes" : 11
+}, {
+  "id" : 73,
+  "nom" : "Sephora Koln Schildergasse",
+  "adresse" : "164 Avenue de la Republique",
+  "pays" : "DE",
+  "region" : "Nordrhein-Westfalen",
+  "surface" : 642,
+  "dateOuverture" : "2009-02-15",
+  "statut" : "OUVERT",
+  "nbEmployes" : 13
+}, {
+  "id" : 74,
+  "nom" : "Sephora Dusseldorf Schadowstrasse",
+  "adresse" : "8 Passage des Arts",
+  "pays" : "DE",
+  "region" : "Nordrhein-Westfalen",
+  "surface" : 110,
+  "dateOuverture" : "2001-03-02",
+  "statut" : "OUVERT",
+  "nbEmployes" : 66
+}, {
+  "id" : 75,
+  "nom" : "Sephora Hamburg Europapassage",
+  "adresse" : "26 Boulevard Principal",
+  "pays" : "DE",
+  "region" : "Hamburg",
+  "surface" : 256,
+  "dateOuverture" : "2023-05-09",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 23
+}, {
+  "id" : 76,
+  "nom" : "Sephora Frankfurt MyZeil",
+  "adresse" : "62 Avenue de la Republique",
+  "pays" : "DE",
+  "region" : "Hessen",
+  "surface" : 285,
+  "dateOuverture" : "2010-08-06",
+  "statut" : "OUVERT",
+  "nbEmployes" : 50
+}, {
+  "id" : 77,
+  "nom" : "Sephora London Oxford Street",
+  "adresse" : "206 Avenue de la Republique",
+  "pays" : "UK",
+  "region" : "London",
+  "surface" : 213,
+  "dateOuverture" : "2012-11-04",
+  "statut" : "OUVERT",
+  "nbEmployes" : 73
+}, {
+  "id" : 79,
+  "nom" : "Sephora London Covent Garden",
+  "adresse" : "200 High Street",
+  "pays" : "UK",
+  "region" : "London",
+  "surface" : 279,
+  "dateOuverture" : "2022-10-20",
+  "statut" : "OUVERT",
+  "nbEmployes" : 27
+}, {
+  "id" : 80,
+  "nom" : "Sephora Manchester Trafford Centre",
+  "adresse" : "45 Place Centrale",
+  "pays" : "UK",
+  "region" : "Manchester",
+  "surface" : 194,
+  "dateOuverture" : "2023-05-12",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 21
+}, {
+  "id" : 81,
+  "nom" : "Sephora Birmingham Bullring",
+  "adresse" : "5 Rue du Commerce",
+  "pays" : "UK",
+  "region" : "Birmingham",
+  "surface" : 338,
+  "dateOuverture" : "2022-04-19",
+  "statut" : "OUVERT",
+  "nbEmployes" : 81
+}, {
+  "id" : 82,
+  "nom" : "Sephora Edinburgh Princes Street",
+  "adresse" : "230 Galerie Marchande",
+  "pays" : "UK",
+  "region" : "Edinburgh",
+  "surface" : 228,
+  "dateOuverture" : "2015-05-13",
+  "statut" : "OUVERT",
+  "nbEmployes" : 43
+}, {
+  "id" : 83,
+  "nom" : "Sephora Bristol Cabot Circus",
+  "adresse" : "191 Main Road",
+  "pays" : "UK",
+  "region" : "Bristol",
+  "surface" : 545,
+  "dateOuverture" : "2016-04-19",
+  "statut" : "OUVERT",
+  "nbEmployes" : 42
+}, {
+  "id" : 84,
+  "nom" : "Sephora New York 5th Avenue",
+  "adresse" : "9 Place Centrale",
+  "pays" : "US",
+  "region" : "New York",
+  "surface" : 186,
+  "dateOuverture" : "2017-02-13",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 55
+}, {
+  "id" : 85,
+  "nom" : "Sephora New York Times Square",
+  "adresse" : "181 Rue du Commerce",
+  "pays" : "US",
+  "region" : "New York",
+  "surface" : 385,
+  "dateOuverture" : "2008-11-09",
+  "statut" : "OUVERT",
+  "nbEmployes" : 56
+}, {
+  "id" : 86,
+  "nom" : "Sephora New York SoHo",
+  "adresse" : "237 High Street",
+  "pays" : "US",
+  "region" : "New York",
+  "surface" : 425,
+  "dateOuverture" : "2018-10-13",
+  "statut" : "OUVERT",
+  "nbEmployes" : 11
+}, {
+  "id" : 87,
+  "nom" : "Sephora Los Angeles Beverly Hills",
+  "adresse" : "215 High Street",
+  "pays" : "US",
+  "region" : "California",
+  "surface" : 533,
+  "dateOuverture" : "2019-03-09",
+  "statut" : "OUVERT",
+  "nbEmployes" : 54
+}, {
+  "id" : 88,
+  "nom" : "Sephora San Francisco Union Square",
+  "adresse" : "103 Boulevard Principal",
+  "pays" : "US",
+  "region" : "California",
+  "surface" : 529,
+  "dateOuverture" : "2016-05-16",
+  "statut" : "OUVERT",
+  "nbEmployes" : 60
+}, {
+  "id" : 89,
+  "nom" : "Sephora Houston Galleria",
+  "adresse" : "162 Main Road",
+  "pays" : "US",
+  "region" : "Texas",
+  "surface" : 179,
+  "dateOuverture" : "1999-10-17",
+  "statut" : "OUVERT",
+  "nbEmployes" : 56
+}, {
+  "id" : 90,
+  "nom" : "Sephora Dallas NorthPark",
+  "adresse" : "38 Rue du Commerce",
+  "pays" : "US",
+  "region" : "Texas",
+  "surface" : 317,
+  "dateOuverture" : "2008-05-27",
+  "statut" : "OUVERT",
+  "nbEmployes" : 18
+}, {
+  "id" : 91,
+  "nom" : "Sephora Miami Design District",
+  "adresse" : "60 Galerie Marchande",
+  "pays" : "US",
+  "region" : "Florida",
+  "surface" : 105,
+  "dateOuverture" : "2015-08-09",
+  "statut" : "OUVERT",
+  "nbEmployes" : 32
+}, {
+  "id" : 92,
+  "nom" : "Sephora Orlando Mall at Millenia",
+  "adresse" : "247 Main Road",
+  "pays" : "US",
+  "region" : "Florida",
+  "surface" : 293,
+  "dateOuverture" : "2011-05-07",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 79
+}, {
+  "id" : 93,
+  "nom" : "Sephora Chicago Michigan Avenue",
+  "adresse" : "37 Place Centrale",
+  "pays" : "US",
+  "region" : "Illinois",
+  "surface" : 431,
+  "dateOuverture" : "2015-02-05",
+  "statut" : "OUVERT",
+  "nbEmployes" : 5
+}, {
+  "id" : 94,
+  "nom" : "Sephora Dubai Mall",
+  "adresse" : "33 Avenue de la Republique",
+  "pays" : "AE",
+  "region" : "Dubai",
+  "surface" : 207,
+  "dateOuverture" : "2008-12-14",
+  "statut" : "OUVERT",
+  "nbEmployes" : 15
+}, {
+  "id" : 95,
+  "nom" : "Sephora Mall of the Emirates",
+  "adresse" : "108 Boulevard Principal",
+  "pays" : "AE",
+  "region" : "Dubai",
+  "surface" : 322,
+  "dateOuverture" : "2011-11-07",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 83
+}, {
+  "id" : 96,
+  "nom" : "Sephora Dubai Marina Mall",
+  "adresse" : "241 Rue du Commerce",
+  "pays" : "AE",
+  "region" : "Dubai",
+  "surface" : 403,
+  "dateOuverture" : "2009-06-03",
+  "statut" : "OUVERT",
+  "nbEmployes" : 21
+}, {
+  "id" : 97,
+  "nom" : "Sephora Abu Dhabi Yas Mall",
+  "adresse" : "171 Main Road",
+  "pays" : "AE",
+  "region" : "Abu Dhabi",
+  "surface" : 272,
+  "dateOuverture" : "2012-05-16",
+  "statut" : "OUVERT",
+  "nbEmployes" : 29
+}, {
+  "id" : 98,
+  "nom" : "Sephora Sharjah Sahara Centre",
+  "adresse" : "1 Galerie Marchande",
+  "pays" : "AE",
+  "region" : "Sharjah",
+  "surface" : 552,
+  "dateOuverture" : "2016-04-26",
+  "statut" : "OUVERT",
+  "nbEmployes" : 26
+}, {
+  "id" : 99,
+  "nom" : "Sephora Shanghai Nanjing Road",
+  "adresse" : "8 Rue du Commerce",
+  "pays" : "CN",
+  "region" : "Shanghai",
+  "surface" : 396,
+  "dateOuverture" : "2000-08-22",
+  "statut" : "OUVERT",
+  "nbEmployes" : 21
+}, {
+  "id" : 100,
+  "nom" : "Sephora Shanghai IFC Mall",
+  "adresse" : "106 Main Road",
+  "pays" : "CN",
+  "region" : "Shanghai",
+  "surface" : 619,
+  "dateOuverture" : "2016-02-13",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 73
+}, {
+  "id" : 101,
+  "nom" : "Sephora Beijing SKP",
+  "adresse" : "59 Avenue de la Republique",
+  "pays" : "CN",
+  "region" : "Beijing",
+  "surface" : 541,
+  "dateOuverture" : "2012-11-02",
+  "statut" : "OUVERT",
+  "nbEmployes" : 21
+}, {
+  "id" : 102,
+  "nom" : "Sephora Beijing Wangfujing",
+  "adresse" : "60 Rue du Commerce",
+  "pays" : "CN",
+  "region" : "Beijing",
+  "surface" : 352,
+  "dateOuverture" : "2019-09-21",
+  "statut" : "OUVERT",
+  "nbEmployes" : 32
+}, {
+  "id" : 103,
+  "nom" : "Sephora Guangzhou Taikoo Hui",
+  "adresse" : "111 Place Centrale",
+  "pays" : "CN",
+  "region" : "Guangzhou",
+  "surface" : 472,
+  "dateOuverture" : "2010-07-14",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 68
+}, {
+  "id" : 104,
+  "nom" : "Sephora Shenzhen MixC",
+  "adresse" : "79 High Street",
+  "pays" : "CN",
+  "region" : "Shenzhen",
+  "surface" : 560,
+  "dateOuverture" : "2003-01-17",
+  "statut" : "OUVERT",
+  "nbEmployes" : 21
+}, {
+  "id" : 105,
+  "nom" : "Sephora Chengdu IFS",
+  "adresse" : "205 Main Road",
+  "pays" : "CN",
+  "region" : "Chengdu",
+  "surface" : 322,
+  "dateOuverture" : "2011-08-21",
+  "statut" : "OUVERT",
+  "nbEmployes" : 14
+}, {
+  "id" : 106,
+  "nom" : "Sephora Dubai 105",
+  "adresse" : "277 Rue Principale",
+  "pays" : "AE",
+  "region" : "Dubai",
+  "surface" : 220,
+  "dateOuverture" : "2024-11-22",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 37
+}, {
+  "id" : 107,
+  "nom" : "Sephora Florida 106",
+  "adresse" : "112 Rue Principale",
+  "pays" : "US",
+  "region" : "Florida",
+  "surface" : 130,
+  "dateOuverture" : "2005-11-16",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 29
+}, {
+  "id" : 108,
+  "nom" : "Sephora Auvergne-Rhone-Alpes 107",
+  "adresse" : "103 Rue Principale",
+  "pays" : "FR",
+  "region" : "Auvergne-Rhone-Alpes",
+  "surface" : 310,
+  "dateOuverture" : "2008-01-03",
+  "statut" : "OUVERT",
+  "nbEmployes" : 22
+}, {
+  "id" : 109,
+  "nom" : "Sephora Sharjah 108",
+  "adresse" : "111 Rue Principale",
+  "pays" : "AE",
+  "region" : "Sharjah",
+  "surface" : 293,
+  "dateOuverture" : "2017-01-18",
+  "statut" : "FERME_TEMPORAIRE",
+  "nbEmployes" : 22
+}, {
+  "id" : 110,
+  "nom" : "Sephora Shanghai 109",
+  "adresse" : "126 Rue Principale",
+  "pays" : "CN",
+  "region" : "Shanghai",
+  "surface" : 280,
+  "dateOuverture" : "2016-04-20",
+  "statut" : "OUVERT",
+  "nbEmployes" : 26
+}, {
+  "id" : 111,
+  "nom" : "Sephora Abu Dhabi 110",
+  "adresse" : "225 Rue Principale",
+  "pays" : "AE",
+  "region" : "Abu Dhabi",
+  "surface" : 394,
+  "dateOuverture" : "2005-10-28",
+  "statut" : "RENOVATION",
+  "nbEmployes" : 10
+}, {
+  "id" : 112,
+  "nom" : "Sephora Bayern 111",
+  "adresse" : "19 Rue Principale",
+  "pays" : "DE",
+  "region" : "Bayern",
+  "surface" : 157,
+  "dateOuverture" : "2021-05-01",
+  "statut" : "OUVERT",
+  "nbEmployes" : 33
+}, {
+  "id" : 113,
+  "nom" : "Sephora Toscana 112",
+  "adresse" : "35 Rue Principale",
+  "pays" : "IT",
+  "region" : "Toscana",
+  "surface" : 272,
+  "dateOuverture" : "2011-02-09",
+  "statut" : "OUVERT",
+  "nbEmployes" : 34
+}, {
+  "id" : 114,
+  "nom" : "Sephora Campania 113",
+  "adresse" : "193 Rue Principale",
+  "pays" : "IT",
+  "region" : "Campania",
+  "surface" : 360,
+  "dateOuverture" : "2024-09-21",
+  "statut" : "OUVERT",
+  "nbEmployes" : 24
+}, {
+  "id" : 115,
+  "nom" : "Sephora Chengdu 114",
+  "adresse" : "30 Rue Principale",
+  "pays" : "CN",
+  "region" : "Chengdu",
+  "surface" : 214,
+  "dateOuverture" : "2010-04-12",
+  "statut" : "OUVERT",
+  "nbEmployes" : 29
+}, {
+  "id" : 116,
+  "nom" : "Sephora Abu Dhabi 115",
+  "adresse" : "6 Rue Principale",
+  "pays" : "AE",
+  "region" : "Abu Dhabi",
+  "surface" : 268,
+  "dateOuverture" : "2017-04-20",
+  "statut" : "OUVERT",
+  "nbEmployes" : 46
+}, {
+  "id" : 117,
+  "nom" : "Sephora Lombardia 116",
+  "adresse" : "73 Rue Principale",
+  "pays" : "IT",
+  "region" : "Lombardia",
+  "surface" : 234,
+  "dateOuverture" : "2018-06-26",
+  "statut" : "OUVERT",
+  "nbEmployes" : 23
+}, {
+  "id" : 118,
+  "nom" : "Sephora Illinois 117",
+  "adresse" : "143 Rue Principale",
+  "pays" : "US",
+  "region" : "Illinois",
+  "surface" : 103,
+  "dateOuverture" : "2014-10-20",
+  "statut" : "OUVERT",
+  "nbEmployes" : 22
+}, {
+  "id" : 119,
+  "nom" : "Sephora Dubai 118",
+  "adresse" : "47 Rue Principale",
+  "pays" : "AE",
+  "region" : "Dubai",
+  "surface" : 319,
+  "dateOuverture" : "2007-10-12",
+  "statut" : "OUVERT",
+  "nbEmployes" : 33
+}, {
+  "id" : 120,
+  "nom" : "Sephora California 119",
+  "adresse" : "134 Rue Principale",
+  "pays" : "US",
+  "region" : "California",
+  "surface" : 139,
+  "dateOuverture" : "2006-08-02",
+  "statut" : "OUVERT",
+  "nbEmployes" : 40
+}, {
+  "id" : 121,
+  "nom" : "Sephora Marseille Vieux-Port 2",
+  "adresse" : "45 Quai du Port",
+  "pays" : "FR",
+  "region" : "PACA",
+  "surface" : 180,
+  "dateOuverture" : "2025-01-10",
+  "statut" : "OUVERT",
+  "nbEmployes" : 22
+}, {
+  "id" : 122,
+  "nom" : "Sephora Dubai Creek Harbour",
+  "adresse" : "12 Waterfront Promenade",
+  "pays" : "AE",
+  "region" : "Dubai",
+  "surface" : 320,
+  "dateOuverture" : "2025-01-05",
+  "statut" : "OUVERT",
+  "nbEmployes" : 35
+}, {
+  "id" : 123,
+  "nom" : "Sephora Lyon Bellecour",
+  "adresse" : "8 Place Bellecour",
+  "pays" : "FR",
+  "region" : "Auvergne-Rhone-Alpes",
+  "surface" : 210,
+  "dateOuverture" : "2025-01-12",
+  "statut" : "OUVERT",
+  "nbEmployes" : 18
+} ]
