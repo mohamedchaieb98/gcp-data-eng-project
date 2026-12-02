@@ -20,3 +20,9 @@ variable "name_prefix" {
   type        = string
   default     = "mchaieb"
 }
+
+variable "job_version" {
+  description = "Bump to re-run BigQuery load/query jobs (job IDs cannot be reused)"
+  type        = string
+  default     = "v1"
+}

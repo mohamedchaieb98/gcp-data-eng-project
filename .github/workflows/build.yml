@@ -10,3 +10,86 @@ jobs:
           java-version: "11"
           distribution: "temurin"
       - run: mvn clean verify
+
+name: Terraform
+
+on:
+  pull_request:
+    paths: ["terraform/**", "data/**", ".github/workflows/terraform.yml"]
+  push:
+    branches: [main]
+    paths: ["terraform/**", "data/**", ".github/workflows/terraform.yml"]
+
+permissions:
+  contents: read
+  id-token: write
+
+env:
+  TF_VAR_FILE: dev.tfvars
+
+jobs:
+  plan:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: terraform
+    steps:
+      - uses: actions/checkout@v4
+      - name: Load Google credentials
+        env:
+          GCP_ADC_JSON: ${{ secrets.GCP_ADC_JSON }}
+        run: |
+          printf '%s' "$GCP_ADC_JSON" > "$RUNNER_TEMP/gcp.json"
+          echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/gcp.json" >> "$GITHUB_ENV"
+          echo "CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE=$RUNNER_TEMP/gcp.json" >> "$GITHUB_ENV"
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_TF_SA }}
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.9.8
+      - run: terraform fmt -check -recursive
+      - run: terraform init
+      - run: terraform validate
+      - run: terraform plan -var-file="$TF_VAR_FILE" -input=false
+
+  apply:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment: dev
+    concurrency: terraform-dev
+    defaults:
+      run:
+        working-directory: terraform
+    steps:
+      - uses: actions/checkout@v4
+      - name: Load Google credentials
+        env:
+          GCP_ADC_JSON: ${{ secrets.GCP_ADC_JSON }}
+        run: |
+          printf '%s' "$GCP_ADC_JSON" > "$RUNNER_TEMP/gcp.json"
+          echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/gcp.json" >> "$GITHUB_ENV"
+          echo "CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE=$RUNNER_TEMP/gcp.json" >> "$GITHUB_ENV"
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_TF_SA }}
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.9.8
+      - run: terraform init
+      - run: terraform apply -var-file="$TF_VAR_FILE" -input=false -auto-approve
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Bytes processed (partition pruning check)
+        run: |
+          DS=sephora_raw_mchaieb_dev
+          {
+            echo "### Dry-run bytes"
+            for q in \
+              "SELECT SUM(CA_TTC) FROM $DS.sales_partitioned" \
+              "SELECT SUM(CA_TTC) FROM $DS.sales_partitioned WHERE date BETWEEN '2024-03-01' AND '2024-03-31'" \
+              "SELECT SUM(CA_TTC) FROM $DS.sales WHERE date BETWEEN '2024-03-01' AND '2024-03-31'"; do
+              echo "- \`$q\`"
+              bq query --dry_run --location=europe-west1 --use_legacy_sql=false "$q" 2>&1 | grep -o "process [0-9]* bytes"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
