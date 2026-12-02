@@ -1,0 +1,7 @@
+target/
+terraform/
+JDD_SEPHORA/
+data/
+.git/
+.idea/
+*.iml
