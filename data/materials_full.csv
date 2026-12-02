@@ -1,0 +1,763 @@
+id,product_id,matiere,origine,fournisseur,pourcentage,certification
+1,1,Beurre de karite,Burkina Faso,IFF,4,bio
+2,1,Niacinamide,Inde,DSM-Firmenich,5,vegan
+3,1,Peptides de cuivre,Suisse,Symrise AG,12,vegan
+4,1,Retinol,Allemagne,Lonza Group,32,none
+5,1,Talc,Italie,Solabia Group,47,none
+6,2,Eau purifiee,France,IFF,18,none
+7,2,Talc,Italie,Gattefosse,12,none
+8,2,Panthenol,Allemagne,Symrise AG,30,vegan
+9,2,Huile d'argan,Maroc,Lipoid Kosmetik,21,bio
+10,2,Collagene marin,Norvege,Solabia Group,13,none
+11,2,Huile d'argan,Maroc,Ashland Global,6,bio
+12,3,Oxyde de zinc,Australie,BASF SE,24,vegan
+13,3,Huile de coco,Philippines,Lonza Group,38,bio
+14,3,Huile de coco,Philippines,Symrise AG,18,bio
+15,3,Silicone dimethicone,Etats-Unis,Ashland Global,20,none
+16,4,Squalane,Espagne,BASF SE,34,bio
+17,4,Ceramides,Japon,Lipoid Kosmetik,14,vegan
+18,4,Dioxyde de titane,Finlande,Croda International,3,none
+19,4,Extrait de the vert,Chine,Givaudan,39,bio
+20,4,Huile de coco,Philippines,Gattefosse,3,bio
+21,4,Peptides de cuivre,Suisse,Gattefosse,7,vegan
+22,5,Acide hyaluronique,Japon,Firmenich,39,vegan
+23,5,Huile d'argan,Maroc,Firmenich,5,bio
+24,5,Collagene marin,Norvege,BASF SE,20,none
+25,5,Eau purifiee,France,Firmenich,6,none
+26,5,Oxyde de zinc,Australie,Ashland Global,14,vegan
+27,5,Oxyde de zinc,Australie,Firmenich,16,vegan
+28,6,Oxyde de zinc,Australie,Seppic,13,vegan
+29,6,Huile d'argan,Maroc,Ashland Global,31,bio
+30,6,Panthenol,Allemagne,Lonza Group,13,vegan
+31,6,Acide hyaluronique,Japon,Ashland Global,19,vegan
+32,6,Glycerine vegetale,Indonesie,BASF SE,24,bio
+33,7,Dioxyde de titane,Finlande,Symrise AG,17,none
+34,7,Niacinamide,Inde,Seppic,26,vegan
+35,7,Huile de jojoba,Mexique,Symrise AG,8,bio
+36,7,Talc,Italie,Symrise AG,17,none
+37,7,Glycerine vegetale,Indonesie,Croda International,32,bio
+38,8,Vitamine C,Chine,Lipoid Kosmetik,35,vegan
+39,8,Vitamine C,Chine,Ashland Global,22,vegan
+40,8,Peptides de cuivre,Suisse,Ashland Global,9,vegan
+41,8,Huile d'argan,Maroc,BASF SE,5,bio
+42,8,Collagene marin,Norvege,BASF SE,18,none
+43,8,Eau purifiee,France,Givaudan,11,none
+44,9,Peptides de cuivre,Suisse,Givaudan,37,vegan
+45,9,Ceramides,Japon,Firmenich,37,vegan
+46,9,Dioxyde de titane,Finlande,Evonik Industries,26,none
+47,10,Oxyde de zinc,Australie,Croda International,18,vegan
+48,10,Huile d'argan,Maroc,Lonza Group,15,bio
+49,10,Cire d'abeille,France,Seppic,17,none
+50,10,Huile de jojoba,Mexique,Gattefosse,25,bio
+51,10,Talc,Italie,Firmenich,11,none
+52,10,Dioxyde de titane,Finlande,Croda International,14,none
+53,11,Huile de rose musquee,Chili,Ashland Global,25,bio
+54,11,Huile de jojoba,Mexique,BASF SE,25,bio
+55,11,Collagene marin,Norvege,Seppic,19,none
+56,11,Mica,Inde,Croda International,19,cruelty-free
+57,11,Silicone dimethicone,Etats-Unis,Givaudan,3,none
+58,11,Huile de jojoba,Mexique,Lonza Group,9,bio
+59,12,Huile de coco,Philippines,DSM-Firmenich,28,bio
+60,12,Glycerine vegetale,Indonesie,DSM-Firmenich,37,bio
+61,12,Mica,Inde,Symrise AG,23,cruelty-free
+62,12,Peptides de cuivre,Suisse,DSM-Firmenich,3,vegan
+63,12,Dioxyde de titane,Finlande,Symrise AG,3,none
+64,12,Extrait de the vert,Chine,BASF SE,3,bio
+65,12,Talc,Italie,Givaudan,3,none
+66,13,Oxyde de zinc,Australie,Firmenich,3,vegan
+67,13,Beurre de karite,Burkina Faso,Symrise AG,19,bio
+68,13,Acide salicylique,Allemagne,Lonza Group,16,vegan
+69,13,Acide salicylique,Allemagne,Symrise AG,12,vegan
+70,13,Eau purifiee,France,Gattefosse,50,none
+71,14,Beurre de karite,Burkina Faso,Croda International,19,bio
+72,14,Huile de jojoba,Mexique,Croda International,17,bio
+73,14,Glycerine vegetale,Indonesie,Ashland Global,8,bio
+74,14,Acide hyaluronique,Japon,Lipoid Kosmetik,31,vegan
+75,14,Peptides de cuivre,Suisse,Symrise AG,12,vegan
+76,14,Oxyde de zinc,Australie,Givaudan,8,vegan
+77,14,Huile d'argan,Maroc,Evonik Industries,5,bio
+78,15,Cire d'abeille,France,Croda International,30,none
+79,15,Beurre de karite,Burkina Faso,IFF,30,bio
+80,15,Ceramides,Japon,Lipoid Kosmetik,3,vegan
+81,15,Talc,Italie,DSM-Firmenich,18,none
+82,15,Vitamine C,Chine,Firmenich,3,vegan
+83,15,Collagene marin,Norvege,Croda International,16,none
+84,16,Ceramides,Japon,Givaudan,6,vegan
+85,16,Glycerine vegetale,Indonesie,BASF SE,6,bio
+86,16,Collagene marin,Norvege,DSM-Firmenich,40,none
+87,16,Extrait de the vert,Chine,Ashland Global,8,bio
+88,16,Huile de jojoba,Mexique,Firmenich,5,bio
+89,16,Oxyde de zinc,Australie,IFF,13,vegan
+90,16,Aloe vera,Mexique,Croda International,22,bio
+91,17,Collagene marin,Norvege,Symrise AG,19,none
+92,17,Dioxyde de titane,Finlande,BASF SE,5,none
+93,17,Huile de jojoba,Mexique,Firmenich,76,bio
+94,18,Silicone dimethicone,Etats-Unis,BASF SE,26,none
+95,18,Niacinamide,Inde,Symrise AG,5,vegan
+96,18,Collagene marin,Norvege,Gattefosse,8,none
+97,18,Collagene marin,Norvege,Firmenich,37,none
+98,18,Niacinamide,Inde,Croda International,11,vegan
+99,18,Acide hyaluronique,Japon,Gattefosse,13,vegan
+100,19,Huile de coco,Philippines,Ashland Global,27,bio
+101,19,Aloe vera,Mexique,Croda International,37,bio
+102,19,Mica,Inde,Gattefosse,18,cruelty-free
+103,19,Beurre de karite,Burkina Faso,Givaudan,8,bio
+104,19,Oxyde de zinc,Australie,DSM-Firmenich,3,vegan
+105,19,Niacinamide,Inde,Croda International,4,vegan
+106,19,Silicone dimethicone,Etats-Unis,Solabia Group,3,none
+107,20,Huile de coco,Philippines,Lonza Group,9,bio
+108,20,Squalane,Espagne,IFF,33,bio
+109,20,Huile de coco,Philippines,Croda International,38,bio
+110,20,Huile de rose musquee,Chili,Seppic,11,bio
+111,20,Dioxyde de titane,Finlande,Ashland Global,3,none
+112,20,Acide hyaluronique,Japon,DSM-Firmenich,3,vegan
+113,20,Mica,Inde,Croda International,3,cruelty-free
+114,21,Panthenol,Allemagne,Gattefosse,15,vegan
+115,21,Panthenol,Allemagne,Symrise AG,40,vegan
+116,21,Talc,Italie,Lonza Group,7,none
+117,21,Cire d'abeille,France,DSM-Firmenich,13,none
+118,21,Squalane,Espagne,BASF SE,9,bio
+119,21,Mica,Inde,IFF,4,cruelty-free
+120,21,Niacinamide,Inde,Croda International,12,vegan
+121,22,Acide hyaluronique,Japon,Firmenich,9,vegan
+122,22,Beurre de karite,Burkina Faso,Evonik Industries,22,bio
+123,22,Huile de rose musquee,Chili,Gattefosse,69,bio
+124,23,Collagene marin,Norvege,BASF SE,18,none
+125,23,Acide salicylique,Allemagne,Givaudan,35,vegan
+126,23,Niacinamide,Inde,Solabia Group,3,vegan
+127,23,Oxyde de zinc,Australie,DSM-Firmenich,44,vegan
+128,24,Panthenol,Allemagne,Lonza Group,32,vegan
+129,24,Retinol,Allemagne,IFF,18,none
+130,24,Huile de rose musquee,Chili,Lipoid Kosmetik,50,bio
+131,25,Niacinamide,Inde,Gattefosse,22,vegan
+132,25,Cire d'abeille,France,Gattefosse,30,none
+133,25,Squalane,Espagne,DSM-Firmenich,22,bio
+134,25,Acide salicylique,Allemagne,Evonik Industries,26,vegan
+135,26,Huile de jojoba,Mexique,Seppic,22,bio
+136,26,Dioxyde de titane,Finlande,Gattefosse,4,none
+137,26,Ceramides,Japon,Givaudan,8,vegan
+138,26,Cire d'abeille,France,DSM-Firmenich,26,none
+139,26,Acide hyaluronique,Japon,Givaudan,18,vegan
+140,26,Eau purifiee,France,Lonza Group,6,none
+141,26,Huile de coco,Philippines,Lipoid Kosmetik,16,bio
+142,27,Collagene marin,Norvege,Croda International,12,none
+143,27,Panthenol,Allemagne,Givaudan,14,vegan
+144,27,Cire d'abeille,France,Gattefosse,29,none
+145,27,Mica,Inde,Lipoid Kosmetik,6,cruelty-free
+146,27,Silicone dimethicone,Etats-Unis,Solabia Group,4,none
+147,27,Peptides de cuivre,Suisse,Givaudan,35,vegan
+148,28,Niacinamide,Inde,Givaudan,12,vegan
+149,28,Eau purifiee,France,Givaudan,20,none
+150,28,Silicone dimethicone,Etats-Unis,Croda International,68,none
+151,29,Huile d'argan,Maroc,Lonza Group,12,bio
+152,29,Aloe vera,Mexique,DSM-Firmenich,6,bio
+153,29,Dioxyde de titane,Finlande,DSM-Firmenich,39,none
+154,29,Dioxyde de titane,Finlande,Lipoid Kosmetik,7,none
+155,29,Oxyde de zinc,Australie,Firmenich,21,vegan
+156,29,Huile de coco,Philippines,Seppic,6,bio
+157,29,Aloe vera,Mexique,Solabia Group,9,bio
+158,30,Beurre de karite,Burkina Faso,BASF SE,35,bio
+159,30,Huile de rose musquee,Chili,Evonik Industries,5,bio
+160,30,Panthenol,Allemagne,Lonza Group,16,vegan
+161,30,Cire d'abeille,France,Ashland Global,23,none
+162,30,Cire d'abeille,France,Lonza Group,7,none
+163,30,Dioxyde de titane,Finlande,Evonik Industries,5,none
+164,30,Mica,Inde,Lipoid Kosmetik,9,cruelty-free
+165,31,Extrait de the vert,Chine,BASF SE,11,bio
+166,31,Oxyde de zinc,Australie,IFF,39,vegan
+167,31,Talc,Italie,Lonza Group,50,none
+168,32,Dioxyde de titane,Finlande,BASF SE,12,none
+169,32,Aloe vera,Mexique,Solabia Group,37,bio
+170,32,Vitamine C,Chine,Solabia Group,26,vegan
+171,32,Retinol,Allemagne,Givaudan,25,none
+172,33,Niacinamide,Inde,BASF SE,29,vegan
+173,33,Beurre de karite,Burkina Faso,Lonza Group,18,bio
+174,33,Ceramides,Japon,BASF SE,28,vegan
+175,33,Silicone dimethicone,Etats-Unis,BASF SE,25,none
+176,34,Silicone dimethicone,Etats-Unis,Croda International,9,none
+177,34,Huile de rose musquee,Chili,Firmenich,29,bio
+178,34,Ceramides,Japon,Seppic,62,vegan
+179,35,Eau purifiee,France,Lipoid Kosmetik,20,none
+180,35,Acide salicylique,Allemagne,Croda International,18,vegan
+181,35,Vitamine C,Chine,Croda International,5,vegan
+182,35,Squalane,Espagne,Croda International,57,bio
+183,36,Huile de jojoba,Mexique,Lipoid Kosmetik,39,bio
+184,36,Peptides de cuivre,Suisse,Croda International,4,vegan
+185,36,Eau purifiee,France,Givaudan,12,none
+186,36,Glycerine vegetale,Indonesie,Symrise AG,31,bio
+187,36,Retinol,Allemagne,Evonik Industries,14,none
+188,37,Oxyde de zinc,Australie,Firmenich,31,vegan
+189,37,Aloe vera,Mexique,Evonik Industries,26,bio
+190,37,Eau purifiee,France,Firmenich,18,none
+191,37,Aloe vera,Mexique,DSM-Firmenich,25,bio
+192,38,Cire d'abeille,France,Lonza Group,27,none
+193,38,Huile de coco,Philippines,DSM-Firmenich,30,bio
+194,38,Glycerine vegetale,Indonesie,Seppic,14,bio
+195,38,Niacinamide,Inde,Evonik Industries,9,vegan
+196,38,Cire d'abeille,France,Seppic,20,none
+197,39,Niacinamide,Inde,Croda International,8,vegan
+198,39,Mica,Inde,Firmenich,33,cruelty-free
+199,39,Silicone dimethicone,Etats-Unis,DSM-Firmenich,32,none
+200,39,Peptides de cuivre,Suisse,Lonza Group,27,vegan
+201,40,Peptides de cuivre,Suisse,Seppic,4,vegan
+202,40,Huile de jojoba,Mexique,Croda International,29,bio
+203,40,Vitamine C,Chine,Solabia Group,37,vegan
+204,40,Cire d'abeille,France,Lipoid Kosmetik,9,none
+205,40,Acide salicylique,Allemagne,BASF SE,5,vegan
+206,40,Retinol,Allemagne,Symrise AG,3,none
+207,40,Panthenol,Allemagne,Lipoid Kosmetik,13,vegan
+208,41,Oxyde de zinc,Australie,Lipoid Kosmetik,4,vegan
+209,41,Acide salicylique,Allemagne,Croda International,37,vegan
+210,41,Vitamine C,Chine,Solabia Group,38,vegan
+211,41,Silicone dimethicone,Etats-Unis,Croda International,7,none
+212,41,Huile d'argan,Maroc,BASF SE,14,bio
+213,42,Cire d'abeille,France,BASF SE,8,none
+214,42,Aloe vera,Mexique,DSM-Firmenich,25,bio
+215,42,Cire d'abeille,France,DSM-Firmenich,17,none
+216,42,Acide salicylique,Allemagne,Solabia Group,33,vegan
+217,42,Extrait de the vert,Chine,Lipoid Kosmetik,10,bio
+218,42,Aloe vera,Mexique,Evonik Industries,4,bio
+219,42,Collagene marin,Norvege,Seppic,3,none
+220,43,Dioxyde de titane,Finlande,IFF,29,none
+221,43,Ceramides,Japon,Evonik Industries,36,vegan
+222,43,Cire d'abeille,France,Croda International,35,none
+223,44,Acide hyaluronique,Japon,Ashland Global,29,vegan
+224,44,Mica,Inde,Evonik Industries,19,cruelty-free
+225,44,Mica,Inde,Givaudan,40,cruelty-free
+226,44,Acide salicylique,Allemagne,Symrise AG,3,vegan
+227,44,Silicone dimethicone,Etats-Unis,Seppic,3,none
+228,44,Vitamine C,Chine,Gattefosse,3,vegan
+229,44,Niacinamide,Inde,Symrise AG,3,vegan
+230,45,Squalane,Espagne,Seppic,29,bio
+231,45,Collagene marin,Norvege,Firmenich,11,none
+232,45,Huile de rose musquee,Chili,Lonza Group,4,bio
+233,45,Panthenol,Allemagne,Solabia Group,7,vegan
+234,45,Talc,Italie,Ashland Global,34,none
+235,45,Ceramides,Japon,Solabia Group,15,vegan
+236,46,Squalane,Espagne,Lonza Group,26,bio
+237,46,Glycerine vegetale,Indonesie,Symrise AG,33,bio
+238,46,Acide salicylique,Allemagne,Lonza Group,28,vegan
+239,46,Squalane,Espagne,Lonza Group,4,bio
+240,46,Collagene marin,Norvege,Seppic,3,none
+241,46,Glycerine vegetale,Indonesie,Seppic,3,bio
+242,46,Peptides de cuivre,Suisse,Lonza Group,3,vegan
+243,47,Ceramides,Japon,BASF SE,12,vegan
+244,47,Panthenol,Allemagne,Seppic,26,vegan
+245,47,Mica,Inde,Croda International,18,cruelty-free
+246,47,Vitamine C,Chine,Symrise AG,3,vegan
+247,47,Collagene marin,Norvege,Lipoid Kosmetik,8,none
+248,47,Huile de jojoba,Mexique,Ashland Global,33,bio
+249,48,Retinol,Allemagne,Symrise AG,18,none
+250,48,Silicone dimethicone,Etats-Unis,IFF,25,none
+251,48,Peptides de cuivre,Suisse,Lipoid Kosmetik,8,vegan
+252,48,Glycerine vegetale,Indonesie,IFF,24,bio
+253,48,Acide salicylique,Allemagne,Lonza Group,3,vegan
+254,48,Aloe vera,Mexique,Ashland Global,19,bio
+255,48,Peptides de cuivre,Suisse,Seppic,3,vegan
+256,49,Dioxyde de titane,Finlande,Firmenich,4,none
+257,49,Aloe vera,Mexique,Solabia Group,38,bio
+258,49,Cire d'abeille,France,Seppic,4,none
+259,49,Glycerine vegetale,Indonesie,IFF,33,bio
+260,49,Dioxyde de titane,Finlande,Givaudan,14,none
+261,49,Vitamine C,Chine,Lonza Group,4,vegan
+262,49,Huile de coco,Philippines,Seppic,3,bio
+263,50,Talc,Italie,BASF SE,24,none
+264,50,Dioxyde de titane,Finlande,Lipoid Kosmetik,23,none
+265,50,Peptides de cuivre,Suisse,Evonik Industries,20,vegan
+266,50,Acide hyaluronique,Japon,DSM-Firmenich,8,vegan
+267,50,Panthenol,Allemagne,Solabia Group,4,vegan
+268,50,Niacinamide,Inde,Ashland Global,21,vegan
+269,51,Glycerine vegetale,Indonesie,Solabia Group,29,bio
+270,51,Extrait de the vert,Chine,Evonik Industries,36,bio
+271,51,Huile d'argan,Maroc,BASF SE,19,bio
+272,51,Acide salicylique,Allemagne,Seppic,6,vegan
+273,51,Vitamine C,Chine,Gattefosse,4,vegan
+274,51,Panthenol,Allemagne,Solabia Group,6,vegan
+275,52,Silicone dimethicone,Etats-Unis,DSM-Firmenich,3,none
+276,52,Mica,Inde,BASF SE,21,cruelty-free
+277,52,Acide salicylique,Allemagne,IFF,17,vegan
+278,52,Huile de coco,Philippines,Seppic,59,bio
+279,53,Cire d'abeille,France,Symrise AG,12,none
+280,53,Dioxyde de titane,Finlande,Seppic,26,none
+281,53,Extrait de the vert,Chine,Symrise AG,26,bio
+282,53,Huile de coco,Philippines,IFF,3,bio
+283,53,Retinol,Allemagne,Firmenich,24,none
+284,53,Acide hyaluronique,Japon,Lipoid Kosmetik,9,vegan
+285,54,Retinol,Allemagne,Evonik Industries,15,none
+286,54,Cire d'abeille,France,Givaudan,29,none
+287,54,Huile de rose musquee,Chili,Lonza Group,27,bio
+288,54,Eau purifiee,France,Lonza Group,5,none
+289,54,Huile de coco,Philippines,Evonik Industries,14,bio
+290,54,Acide salicylique,Allemagne,Firmenich,10,vegan
+291,55,Eau purifiee,France,Solabia Group,14,none
+292,55,Beurre de karite,Burkina Faso,Ashland Global,9,bio
+293,55,Acide salicylique,Allemagne,Gattefosse,77,vegan
+294,56,Extrait de the vert,Chine,Gattefosse,28,bio
+295,56,Squalane,Espagne,Gattefosse,8,bio
+296,56,Ceramides,Japon,IFF,35,vegan
+297,56,Silicone dimethicone,Etats-Unis,DSM-Firmenich,17,none
+298,56,Retinol,Allemagne,BASF SE,6,none
+299,56,Retinol,Allemagne,Lonza Group,3,none
+300,56,Aloe vera,Mexique,Evonik Industries,3,bio
+301,57,Squalane,Espagne,Lipoid Kosmetik,18,bio
+302,57,Niacinamide,Inde,IFF,16,vegan
+303,57,Dioxyde de titane,Finlande,Lonza Group,66,none
+304,58,Huile de rose musquee,Chili,Croda International,24,bio
+305,58,Retinol,Allemagne,Gattefosse,39,none
+306,58,Huile de coco,Philippines,DSM-Firmenich,12,bio
+307,58,Extrait de the vert,Chine,DSM-Firmenich,7,bio
+308,58,Peptides de cuivre,Suisse,Croda International,11,vegan
+309,58,Collagene marin,Norvege,Ashland Global,7,none
+310,59,Extrait de the vert,Chine,Croda International,30,bio
+311,59,Dioxyde de titane,Finlande,Evonik Industries,9,none
+312,59,Acide hyaluronique,Japon,Ashland Global,18,vegan
+313,59,Peptides de cuivre,Suisse,Givaudan,43,vegan
+314,60,Huile de jojoba,Mexique,Evonik Industries,17,bio
+315,60,Oxyde de zinc,Australie,DSM-Firmenich,11,vegan
+316,60,Extrait de the vert,Chine,Gattefosse,3,bio
+317,60,Huile de coco,Philippines,Croda International,5,bio
+318,60,Vitamine C,Chine,IFF,27,vegan
+319,60,Collagene marin,Norvege,Solabia Group,37,none
+320,61,Eau purifiee,France,Givaudan,18,none
+321,61,Glycerine vegetale,Indonesie,Solabia Group,16,bio
+322,61,Acide hyaluronique,Japon,Lipoid Kosmetik,66,vegan
+323,62,Ceramides,Japon,IFF,35,vegan
+324,62,Ceramides,Japon,BASF SE,20,vegan
+325,62,Huile de jojoba,Mexique,Lonza Group,33,bio
+326,62,Collagene marin,Norvege,IFF,12,none
+327,63,Vitamine C,Chine,Firmenich,17,vegan
+328,63,Panthenol,Allemagne,Evonik Industries,15,vegan
+329,63,Acide hyaluronique,Japon,Symrise AG,8,vegan
+330,63,Huile de jojoba,Mexique,Solabia Group,60,bio
+331,64,Squalane,Espagne,Gattefosse,36,bio
+332,64,Acide hyaluronique,Japon,BASF SE,10,vegan
+333,64,Acide hyaluronique,Japon,IFF,54,vegan
+334,65,Silicone dimethicone,Etats-Unis,Croda International,10,none
+335,65,Squalane,Espagne,Solabia Group,9,bio
+336,65,Ceramides,Japon,Symrise AG,33,vegan
+337,65,Oxyde de zinc,Australie,BASF SE,38,vegan
+338,65,Mica,Inde,Solabia Group,4,cruelty-free
+339,65,Huile de jojoba,Mexique,Lipoid Kosmetik,6,bio
+340,66,Huile de rose musquee,Chili,Gattefosse,7,bio
+341,66,Glycerine vegetale,Indonesie,Evonik Industries,7,bio
+342,66,Niacinamide,Inde,Givaudan,7,vegan
+343,66,Mica,Inde,Gattefosse,4,cruelty-free
+344,66,Panthenol,Allemagne,Croda International,35,vegan
+345,66,Retinol,Allemagne,Solabia Group,40,none
+346,67,Niacinamide,Inde,Givaudan,5,vegan
+347,67,Collagene marin,Norvege,Croda International,7,none
+348,67,Beurre de karite,Burkina Faso,Evonik Industries,8,bio
+349,67,Silicone dimethicone,Etats-Unis,IFF,38,none
+350,67,Beurre de karite,Burkina Faso,Evonik Industries,19,bio
+351,67,Acide hyaluronique,Japon,Croda International,23,vegan
+352,68,Dioxyde de titane,Finlande,Lipoid Kosmetik,10,none
+353,68,Mica,Inde,BASF SE,11,cruelty-free
+354,68,Squalane,Espagne,BASF SE,27,bio
+355,68,Panthenol,Allemagne,Givaudan,4,vegan
+356,68,Beurre de karite,Burkina Faso,Firmenich,48,bio
+357,69,Huile de jojoba,Mexique,Lonza Group,34,bio
+358,69,Ceramides,Japon,Ashland Global,10,vegan
+359,69,Huile de rose musquee,Chili,Gattefosse,23,bio
+360,69,Collagene marin,Norvege,Gattefosse,8,none
+361,69,Acide hyaluronique,Japon,BASF SE,4,vegan
+362,69,Acide salicylique,Allemagne,Evonik Industries,21,vegan
+363,70,Talc,Italie,Ashland Global,11,none
+364,70,Glycerine vegetale,Indonesie,IFF,6,bio
+365,70,Acide salicylique,Allemagne,Firmenich,16,vegan
+366,70,Beurre de karite,Burkina Faso,DSM-Firmenich,67,bio
+367,71,Silicone dimethicone,Etats-Unis,Firmenich,21,none
+368,71,Ceramides,Japon,DSM-Firmenich,5,vegan
+369,71,Squalane,Espagne,BASF SE,74,bio
+370,72,Eau purifiee,France,Gattefosse,20,none
+371,72,Panthenol,Allemagne,Solabia Group,25,vegan
+372,72,Collagene marin,Norvege,Ashland Global,6,none
+373,72,Panthenol,Allemagne,Givaudan,40,vegan
+374,72,Dioxyde de titane,Finlande,Firmenich,9,none
+375,73,Dioxyde de titane,Finlande,Symrise AG,38,none
+376,73,Dioxyde de titane,Finlande,BASF SE,16,none
+377,73,Talc,Italie,Symrise AG,46,none
+378,74,Dioxyde de titane,Finlande,Gattefosse,20,none
+379,74,Huile de rose musquee,Chili,DSM-Firmenich,38,bio
+380,74,Huile d'argan,Maroc,IFF,9,bio
+381,74,Niacinamide,Inde,Ashland Global,3,vegan
+382,74,Vitamine C,Chine,Lipoid Kosmetik,7,vegan
+383,74,Oxyde de zinc,Australie,Lonza Group,16,vegan
+384,74,Huile d'argan,Maroc,IFF,7,bio
+385,75,Acide hyaluronique,Japon,IFF,10,vegan
+386,75,Glycerine vegetale,Indonesie,Givaudan,37,bio
+387,75,Oxyde de zinc,Australie,IFF,53,vegan
+388,76,Retinol,Allemagne,Symrise AG,39,none
+389,76,Dioxyde de titane,Finlande,DSM-Firmenich,22,none
+390,76,Dioxyde de titane,Finlande,Lonza Group,39,none
+391,77,Talc,Italie,Solabia Group,24,none
+392,77,Mica,Inde,DSM-Firmenich,25,cruelty-free
+393,77,Acide hyaluronique,Japon,Lipoid Kosmetik,13,vegan
+394,77,Aloe vera,Mexique,Croda International,6,bio
+395,77,Acide hyaluronique,Japon,Seppic,32,vegan
+396,78,Huile de jojoba,Mexique,Ashland Global,27,bio
+397,78,Eau purifiee,France,IFF,30,none
+398,78,Extrait de the vert,Chine,IFF,39,bio
+399,78,Extrait de the vert,Chine,IFF,4,bio
+400,79,Huile d'argan,Maroc,DSM-Firmenich,21,bio
+401,79,Peptides de cuivre,Suisse,IFF,34,vegan
+402,79,Extrait de the vert,Chine,IFF,7,bio
+403,79,Niacinamide,Inde,Croda International,34,vegan
+404,79,Talc,Italie,Symrise AG,4,none
+405,80,Vitamine C,Chine,IFF,8,vegan
+406,80,Collagene marin,Norvege,Gattefosse,18,none
+407,80,Huile de jojoba,Mexique,Lonza Group,22,bio
+408,80,Huile de coco,Philippines,Seppic,14,bio
+409,80,Acide hyaluronique,Japon,BASF SE,25,vegan
+410,80,Beurre de karite,Burkina Faso,Evonik Industries,10,bio
+411,80,Retinol,Allemagne,Seppic,3,none
+412,81,Retinol,Allemagne,Givaudan,36,none
+413,81,Dioxyde de titane,Finlande,IFF,31,none
+414,81,Aloe vera,Mexique,BASF SE,4,bio
+415,81,Peptides de cuivre,Suisse,Seppic,20,vegan
+416,81,Acide hyaluronique,Japon,IFF,4,vegan
+417,81,Mica,Inde,Croda International,5,cruelty-free
+418,82,Niacinamide,Inde,Evonik Industries,11,vegan
+419,82,Glycerine vegetale,Indonesie,Evonik Industries,28,bio
+420,82,Retinol,Allemagne,Firmenich,21,none
+421,82,Panthenol,Allemagne,DSM-Firmenich,17,vegan
+422,82,Dioxyde de titane,Finlande,BASF SE,6,none
+423,82,Aloe vera,Mexique,Lonza Group,7,bio
+424,82,Mica,Inde,Lipoid Kosmetik,10,cruelty-free
+425,83,Glycerine vegetale,Indonesie,Croda International,19,bio
+426,83,Vitamine C,Chine,Evonik Industries,35,vegan
+427,83,Peptides de cuivre,Suisse,Seppic,6,vegan
+428,83,Glycerine vegetale,Indonesie,Croda International,9,bio
+429,83,Huile de jojoba,Mexique,Solabia Group,20,bio
+430,83,Talc,Italie,Lonza Group,11,none
+431,84,Mica,Inde,Ashland Global,32,cruelty-free
+432,84,Huile d'argan,Maroc,Ashland Global,5,bio
+433,84,Peptides de cuivre,Suisse,Solabia Group,30,vegan
+434,84,Dioxyde de titane,Finlande,DSM-Firmenich,33,none
+435,85,Silicone dimethicone,Etats-Unis,Gattefosse,7,none
+436,85,Oxyde de zinc,Australie,Lipoid Kosmetik,11,vegan
+437,85,Oxyde de zinc,Australie,Croda International,29,vegan
+438,85,Eau purifiee,France,Solabia Group,11,none
+439,85,Huile de rose musquee,Chili,Solabia Group,8,bio
+440,85,Beurre de karite,Burkina Faso,IFF,12,bio
+441,85,Aloe vera,Mexique,Evonik Industries,22,bio
+442,86,Acide hyaluronique,Japon,Symrise AG,26,vegan
+443,86,Dioxyde de titane,Finlande,Firmenich,3,none
+444,86,Glycerine vegetale,Indonesie,Ashland Global,26,bio
+445,86,Glycerine vegetale,Indonesie,Lonza Group,24,bio
+446,86,Acide hyaluronique,Japon,BASF SE,14,vegan
+447,86,Acide salicylique,Allemagne,Firmenich,4,vegan
+448,86,Glycerine vegetale,Indonesie,Gattefosse,3,bio
+449,87,Glycerine vegetale,Indonesie,Givaudan,16,bio
+450,87,Mica,Inde,Ashland Global,11,cruelty-free
+451,87,Panthenol,Allemagne,Lipoid Kosmetik,73,vegan
+452,88,Mica,Inde,Croda International,8,cruelty-free
+453,88,Silicone dimethicone,Etats-Unis,DSM-Firmenich,24,none
+454,88,Dioxyde de titane,Finlande,BASF SE,68,none
+455,89,Ceramides,Japon,Firmenich,29,vegan
+456,89,Huile de coco,Philippines,Solabia Group,12,bio
+457,89,Peptides de cuivre,Suisse,Givaudan,32,vegan
+458,89,Panthenol,Allemagne,Lipoid Kosmetik,13,vegan
+459,89,Beurre de karite,Burkina Faso,IFF,14,bio
+460,90,Huile de jojoba,Mexique,Symrise AG,3,bio
+461,90,Panthenol,Allemagne,Givaudan,17,vegan
+462,90,Beurre de karite,Burkina Faso,Givaudan,18,bio
+463,90,Aloe vera,Mexique,Evonik Industries,9,bio
+464,90,Talc,Italie,BASF SE,25,none
+465,90,Dioxyde de titane,Finlande,Croda International,20,none
+466,90,Panthenol,Allemagne,DSM-Firmenich,8,vegan
+467,91,Extrait de the vert,Chine,Evonik Industries,16,bio
+468,91,Silicone dimethicone,Etats-Unis,Ashland Global,25,none
+469,91,Aloe vera,Mexique,Symrise AG,59,bio
+470,92,Vitamine C,Chine,Gattefosse,19,vegan
+471,92,Squalane,Espagne,BASF SE,13,bio
+472,92,Acide salicylique,Allemagne,Lonza Group,26,vegan
+473,92,Dioxyde de titane,Finlande,BASF SE,24,none
+474,92,Acide hyaluronique,Japon,Seppic,10,vegan
+475,92,Talc,Italie,IFF,4,none
+476,92,Niacinamide,Inde,Ashland Global,4,vegan
+477,93,Talc,Italie,Lipoid Kosmetik,29,none
+478,93,Squalane,Espagne,Firmenich,28,bio
+479,93,Huile d'argan,Maroc,Croda International,18,bio
+480,93,Huile de coco,Philippines,Croda International,8,bio
+481,93,Acide salicylique,Allemagne,Firmenich,10,vegan
+482,93,Mica,Inde,Lonza Group,4,cruelty-free
+483,93,Panthenol,Allemagne,Symrise AG,3,vegan
+484,94,Mica,Inde,Ashland Global,37,cruelty-free
+485,94,Silicone dimethicone,Etats-Unis,Lonza Group,13,none
+486,94,Cire d'abeille,France,Croda International,39,none
+487,94,Dioxyde de titane,Finlande,Solabia Group,11,none
+488,95,Beurre de karite,Burkina Faso,Seppic,28,bio
+489,95,Collagene marin,Norvege,Croda International,27,none
+490,95,Ceramides,Japon,BASF SE,34,vegan
+491,95,Squalane,Espagne,Evonik Industries,7,bio
+492,95,Vitamine C,Chine,Croda International,4,vegan
+493,96,Retinol,Allemagne,Croda International,25,none
+494,96,Huile d'argan,Maroc,Symrise AG,27,bio
+495,96,Collagene marin,Norvege,IFF,33,none
+496,96,Cire d'abeille,France,Croda International,15,none
+497,97,Cire d'abeille,France,Givaudan,27,none
+498,97,Acide salicylique,Allemagne,Lonza Group,3,vegan
+499,97,Silicone dimethicone,Etats-Unis,Evonik Industries,3,none
+500,97,Peptides de cuivre,Suisse,Symrise AG,67,vegan
+501,98,Acide salicylique,Allemagne,IFF,11,vegan
+502,98,Niacinamide,Inde,Ashland Global,17,vegan
+503,98,Huile d'argan,Maroc,Gattefosse,39,bio
+504,98,Aloe vera,Mexique,Symrise AG,10,bio
+505,98,Talc,Italie,Seppic,16,none
+506,98,Talc,Italie,Gattefosse,4,none
+507,98,Panthenol,Allemagne,IFF,3,vegan
+508,99,Silicone dimethicone,Etats-Unis,Ashland Global,34,none
+509,99,Peptides de cuivre,Suisse,DSM-Firmenich,7,vegan
+510,99,Huile de coco,Philippines,BASF SE,59,bio
+511,100,Glycerine vegetale,Indonesie,Gattefosse,22,bio
+512,100,Acide hyaluronique,Japon,Seppic,36,vegan
+513,100,Glycerine vegetale,Indonesie,Givaudan,13,bio
+514,100,Silicone dimethicone,Etats-Unis,Croda International,4,none
+515,100,Glycerine vegetale,Indonesie,Evonik Industries,6,bio
+516,100,Mica,Inde,Symrise AG,19,cruelty-free
+517,101,Collagene marin,Norvege,Ashland Global,18,none
+518,101,Ceramides,Japon,Gattefosse,31,vegan
+519,101,Huile de rose musquee,Chili,Symrise AG,12,bio
+520,101,Huile de coco,Philippines,Croda International,16,bio
+521,101,Silicone dimethicone,Etats-Unis,DSM-Firmenich,12,none
+522,101,Retinol,Allemagne,Ashland Global,4,none
+523,101,Huile de rose musquee,Chili,DSM-Firmenich,7,bio
+524,102,Huile d'argan,Maroc,Lipoid Kosmetik,27,bio
+525,102,Vitamine C,Chine,Ashland Global,9,vegan
+526,102,Cire d'abeille,France,Gattefosse,5,none
+527,102,Cire d'abeille,France,Gattefosse,8,none
+528,102,Collagene marin,Norvege,Solabia Group,51,none
+529,103,Retinol,Allemagne,Evonik Industries,29,none
+530,103,Aloe vera,Mexique,Evonik Industries,34,bio
+531,103,Silicone dimethicone,Etats-Unis,Ashland Global,32,none
+532,103,Huile de jojoba,Mexique,Firmenich,5,bio
+533,104,Acide salicylique,Allemagne,Gattefosse,35,vegan
+534,104,Oxyde de zinc,Australie,Symrise AG,35,vegan
+535,104,Collagene marin,Norvege,Firmenich,11,none
+536,104,Cire d'abeille,France,Gattefosse,19,none
+537,105,Niacinamide,Inde,Evonik Industries,7,vegan
+538,105,Cire d'abeille,France,Lipoid Kosmetik,21,none
+539,105,Ceramides,Japon,Croda International,72,vegan
+540,106,Acide hyaluronique,Japon,Symrise AG,36,vegan
+541,106,Huile de jojoba,Mexique,IFF,40,bio
+542,106,Silicone dimethicone,Etats-Unis,Symrise AG,17,none
+543,106,Extrait de the vert,Chine,Givaudan,7,bio
+544,107,Peptides de cuivre,Suisse,Lonza Group,27,vegan
+545,107,Niacinamide,Inde,Solabia Group,23,vegan
+546,107,Mica,Inde,Seppic,40,cruelty-free
+547,107,Retinol,Allemagne,Lonza Group,4,none
+548,107,Silicone dimethicone,Etats-Unis,Ashland Global,6,none
+549,108,Mica,Inde,Ashland Global,40,cruelty-free
+550,108,Cire d'abeille,France,DSM-Firmenich,29,none
+551,108,Squalane,Espagne,Firmenich,8,bio
+552,108,Niacinamide,Inde,Firmenich,19,vegan
+553,108,Retinol,Allemagne,DSM-Firmenich,4,none
+554,109,Niacinamide,Inde,Firmenich,40,vegan
+555,109,Acide salicylique,Allemagne,Lonza Group,33,vegan
+556,109,Huile de rose musquee,Chili,Lonza Group,13,bio
+557,109,Panthenol,Allemagne,DSM-Firmenich,7,vegan
+558,109,Mica,Inde,Croda International,7,cruelty-free
+559,110,Acide hyaluronique,Japon,Ashland Global,8,vegan
+560,110,Glycerine vegetale,Indonesie,Gattefosse,14,bio
+561,110,Dioxyde de titane,Finlande,Firmenich,4,none
+562,110,Peptides de cuivre,Suisse,Evonik Industries,32,vegan
+563,110,Acide salicylique,Allemagne,Lipoid Kosmetik,12,vegan
+564,110,Niacinamide,Inde,Croda International,3,vegan
+565,110,Huile de rose musquee,Chili,Evonik Industries,27,bio
+566,111,Huile de coco,Philippines,Givaudan,22,bio
+567,111,Squalane,Espagne,Evonik Industries,35,bio
+568,111,Ceramides,Japon,BASF SE,7,vegan
+569,111,Extrait de the vert,Chine,Seppic,36,bio
+570,112,Huile de rose musquee,Chili,DSM-Firmenich,26,bio
+571,112,Huile de rose musquee,Chili,Lipoid Kosmetik,27,bio
+572,112,Silicone dimethicone,Etats-Unis,Gattefosse,16,none
+573,112,Silicone dimethicone,Etats-Unis,DSM-Firmenich,31,none
+574,113,Acide hyaluronique,Japon,Lonza Group,34,vegan
+575,113,Acide hyaluronique,Japon,IFF,28,vegan
+576,113,Mica,Inde,Lonza Group,38,cruelty-free
+577,114,Silicone dimethicone,Etats-Unis,DSM-Firmenich,5,none
+578,114,Huile de jojoba,Mexique,IFF,7,bio
+579,114,Extrait de the vert,Chine,Lipoid Kosmetik,88,bio
+580,115,Peptides de cuivre,Suisse,Ashland Global,28,vegan
+581,115,Niacinamide,Inde,Evonik Industries,39,vegan
+582,115,Vitamine C,Chine,Lipoid Kosmetik,33,vegan
+583,116,Ceramides,Japon,IFF,24,vegan
+584,116,Niacinamide,Inde,Symrise AG,22,vegan
+585,116,Squalane,Espagne,Solabia Group,18,bio
+586,116,Acide salicylique,Allemagne,Firmenich,20,vegan
+587,116,Huile de rose musquee,Chili,Gattefosse,6,bio
+588,116,Huile de rose musquee,Chili,BASF SE,5,bio
+589,116,Panthenol,Allemagne,Solabia Group,5,vegan
+590,117,Huile d'argan,Maroc,Symrise AG,13,bio
+591,117,Huile de coco,Philippines,Lonza Group,6,bio
+592,117,Cire d'abeille,France,Lonza Group,5,none
+593,117,Talc,Italie,IFF,76,none
+594,118,Oxyde de zinc,Australie,BASF SE,13,vegan
+595,118,Mica,Inde,Givaudan,16,cruelty-free
+596,118,Cire d'abeille,France,Seppic,13,none
+597,118,Glycerine vegetale,Indonesie,Seppic,10,bio
+598,118,Panthenol,Allemagne,Croda International,48,vegan
+599,119,Glycerine vegetale,Indonesie,Solabia Group,26,bio
+600,119,Squalane,Espagne,Croda International,7,bio
+601,119,Huile de coco,Philippines,Givaudan,9,bio
+602,119,Acide hyaluronique,Japon,Lipoid Kosmetik,23,vegan
+603,119,Squalane,Espagne,DSM-Firmenich,35,bio
+604,120,Dioxyde de titane,Finlande,Gattefosse,15,none
+605,120,Collagene marin,Norvege,BASF SE,40,none
+606,120,Dioxyde de titane,Finlande,Lonza Group,23,none
+607,120,Huile d'argan,Maroc,Firmenich,4,bio
+608,120,Collagene marin,Norvege,Givaudan,11,none
+609,120,Huile de rose musquee,Chili,Lonza Group,7,bio
+610,121,Glycerine vegetale,Indonesie,BASF SE,4,bio
+611,121,Extrait de the vert,Chine,Croda International,37,bio
+612,121,Squalane,Espagne,Evonik Industries,15,bio
+613,121,Silicone dimethicone,Etats-Unis,Lipoid Kosmetik,21,none
+614,121,Huile de coco,Philippines,Givaudan,4,bio
+615,121,Retinol,Allemagne,Lonza Group,7,none
+616,121,Huile de rose musquee,Chili,Ashland Global,12,bio
+617,122,Eau purifiee,France,Gattefosse,39,none
+618,122,Cire d'abeille,France,Lipoid Kosmetik,35,none
+619,122,Talc,Italie,Firmenich,9,none
+620,122,Retinol,Allemagne,BASF SE,5,none
+621,122,Huile de rose musquee,Chili,Lonza Group,6,bio
+622,122,Cire d'abeille,France,Solabia Group,3,none
+623,122,Silicone dimethicone,Etats-Unis,Givaudan,3,none
+624,123,Mica,Inde,Solabia Group,18,cruelty-free
+625,123,Silicone dimethicone,Etats-Unis,Croda International,34,none
+626,123,Niacinamide,Inde,DSM-Firmenich,28,vegan
+627,123,Collagene marin,Norvege,Croda International,9,none
+628,123,Beurre de karite,Burkina Faso,Seppic,5,bio
+629,123,Acide salicylique,Allemagne,Solabia Group,3,vegan
+630,123,Huile d'argan,Maroc,DSM-Firmenich,3,bio
+631,124,Huile d'argan,Maroc,IFF,32,bio
+632,124,Niacinamide,Inde,Gattefosse,40,vegan
+633,124,Niacinamide,Inde,Ashland Global,11,vegan
+634,124,Squalane,Espagne,Seppic,7,bio
+635,124,Silicone dimethicone,Etats-Unis,IFF,5,none
+636,124,Ceramides,Japon,Solabia Group,5,vegan
+637,125,Ceramides,Japon,Evonik Industries,24,vegan
+638,125,Aloe vera,Mexique,Evonik Industries,15,bio
+639,125,Peptides de cuivre,Suisse,Evonik Industries,19,vegan
+640,125,Huile d'argan,Maroc,Ashland Global,42,bio
+641,126,Extrait de the vert,Chine,Firmenich,7,bio
+642,126,Retinol,Allemagne,Firmenich,20,none
+643,126,Squalane,Espagne,Firmenich,8,bio
+644,126,Silicone dimethicone,Etats-Unis,Solabia Group,28,none
+645,126,Extrait de the vert,Chine,Lipoid Kosmetik,37,bio
+646,127,Oxyde de zinc,Australie,Gattefosse,26,vegan
+647,127,Mica,Inde,Lonza Group,9,cruelty-free
+648,127,Squalane,Espagne,Seppic,33,bio
+649,127,Aloe vera,Mexique,Seppic,15,bio
+650,127,Huile de coco,Philippines,IFF,12,bio
+651,127,Extrait de the vert,Chine,Givaudan,5,bio
+652,128,Peptides de cuivre,Suisse,BASF SE,8,vegan
+653,128,Huile d'argan,Maroc,Lonza Group,17,bio
+654,128,Huile de jojoba,Mexique,Lonza Group,15,bio
+655,128,Silicone dimethicone,Etats-Unis,DSM-Firmenich,32,none
+656,128,Mica,Inde,Evonik Industries,9,cruelty-free
+657,128,Niacinamide,Inde,Lipoid Kosmetik,19,vegan
+658,129,Acide salicylique,Allemagne,Solabia Group,12,vegan
+659,129,Huile de rose musquee,Chili,Lipoid Kosmetik,9,bio
+660,129,Huile de rose musquee,Chili,Givaudan,35,bio
+661,129,Extrait de the vert,Chine,Evonik Industries,44,bio
+662,130,Beurre de karite,Burkina Faso,Croda International,26,bio
+663,130,Niacinamide,Inde,Lonza Group,10,vegan
+664,130,Huile d'argan,Maroc,Croda International,37,bio
+665,130,Acide hyaluronique,Japon,Firmenich,5,vegan
+666,130,Squalane,Espagne,BASF SE,11,bio
+667,130,Ceramides,Japon,Gattefosse,3,vegan
+668,130,Niacinamide,Inde,DSM-Firmenich,8,vegan
+669,131,Niacinamide,Inde,DSM-Firmenich,6,vegan
+670,131,Acide salicylique,Allemagne,Solabia Group,37,vegan
+671,131,Eau purifiee,France,Gattefosse,57,none
+672,132,Oxyde de zinc,Australie,Ashland Global,32,vegan
+673,132,Peptides de cuivre,Suisse,Firmenich,23,vegan
+674,132,Glycerine vegetale,Indonesie,Symrise AG,31,bio
+675,132,Acide hyaluronique,Japon,Symrise AG,14,vegan
+676,133,Mica,Inde,Evonik Industries,16,cruelty-free
+677,133,Cire d'abeille,France,Seppic,17,none
+678,133,Aloe vera,Mexique,BASF SE,17,bio
+679,133,Huile de coco,Philippines,Symrise AG,3,bio
+680,133,Cire d'abeille,France,Lonza Group,47,none
+681,134,Niacinamide,Inde,Lonza Group,14,vegan
+682,134,Collagene marin,Norvege,BASF SE,37,none
+683,134,Silicone dimethicone,Etats-Unis,Solabia Group,6,none
+684,134,Aloe vera,Mexique,Symrise AG,24,bio
+685,134,Huile de coco,Philippines,IFF,11,bio
+686,134,Niacinamide,Inde,Symrise AG,4,vegan
+687,134,Extrait de the vert,Chine,DSM-Firmenich,4,bio
+688,135,Mica,Inde,Givaudan,33,cruelty-free
+689,135,Ceramides,Japon,DSM-Firmenich,14,vegan
+690,135,Cire d'abeille,France,Evonik Industries,20,none
+691,135,Peptides de cuivre,Suisse,Gattefosse,33,vegan
+692,136,Collagene marin,Norvege,Gattefosse,34,none
+693,136,Dioxyde de titane,Finlande,Firmenich,35,none
+694,136,Huile de coco,Philippines,BASF SE,31,bio
+695,137,Huile de jojoba,Mexique,Symrise AG,17,bio
+696,137,Huile de rose musquee,Chili,Seppic,32,bio
+697,137,Mica,Inde,BASF SE,8,cruelty-free
+698,137,Retinol,Allemagne,IFF,43,none
+699,138,Ceramides,Japon,Seppic,17,vegan
+700,138,Retinol,Allemagne,Firmenich,13,none
+701,138,Peptides de cuivre,Suisse,Seppic,37,vegan
+702,138,Huile de jojoba,Mexique,Firmenich,26,bio
+703,138,Aloe vera,Mexique,DSM-Firmenich,4,bio
+704,138,Ceramides,Japon,IFF,3,vegan
+705,139,Talc,Italie,IFF,28,none
+706,139,Eau purifiee,France,Solabia Group,31,none
+707,139,Beurre de karite,Burkina Faso,Croda International,6,bio
+708,139,Niacinamide,Inde,Lonza Group,31,vegan
+709,139,Collagene marin,Norvege,Croda International,4,none
+710,140,Oxyde de zinc,Australie,Lonza Group,8,vegan
+711,140,Mica,Inde,Ashland Global,31,cruelty-free
+712,140,Squalane,Espagne,Ashland Global,30,bio
+713,140,Retinol,Allemagne,Givaudan,16,none
+714,140,Huile de jojoba,Mexique,BASF SE,7,bio
+715,140,Eau purifiee,France,Seppic,4,none
+716,140,Acide salicylique,Allemagne,Firmenich,4,vegan
+717,141,Acide hyaluronique,Japon,Croda International,3,vegan
+718,141,Aloe vera,Mexique,IFF,33,bio
+719,141,Oxyde de zinc,Australie,Gattefosse,25,vegan
+720,141,Cire d'abeille,France,Seppic,30,none
+721,141,Acide hyaluronique,Japon,Evonik Industries,3,vegan
+722,141,Acide hyaluronique,Japon,Firmenich,3,vegan
+723,141,Mica,Inde,Symrise AG,3,cruelty-free
+724,142,Beurre de karite,Burkina Faso,Solabia Group,26,bio
+725,142,Ceramides,Japon,Croda International,18,vegan
+726,142,Eau purifiee,France,Firmenich,26,none
+727,142,Mica,Inde,Symrise AG,16,cruelty-free
+728,142,Squalane,Espagne,Lonza Group,14,bio
+729,175,Beurre de karite,Burkina Faso,Lonza Group,36,bio
+730,175,Panthenol,Allemagne,Givaudan,39,vegan
+731,175,Squalane,Espagne,DSM-Firmenich,9,bio
+732,175,Ceramides,Japon,IFF,5,vegan
+733,175,Panthenol,Allemagne,Gattefosse,3,vegan
+734,175,Panthenol,Allemagne,Gattefosse,5,vegan
+735,175,Huile de coco,Philippines,IFF,3,bio
+736,176,Huile de jojoba,Mexique,BASF SE,9,bio
+737,176,Cire d'abeille,France,Symrise AG,16,none
+738,176,Panthenol,Allemagne,IFF,25,vegan
+739,176,Huile de rose musquee,Chili,Symrise AG,50,bio
+740,177,Huile de jojoba,Mexique,IFF,38,bio
+741,177,Huile de jojoba,Mexique,IFF,18,bio
+742,177,Cire d'abeille,France,DSM-Firmenich,44,none
+743,178,Retinol,Allemagne,Givaudan,31,none
+744,178,Acide hyaluronique,Japon,Lipoid Kosmetik,9,vegan
+745,178,Oxyde de zinc,Australie,Croda International,60,vegan
+746,179,Retinol,Allemagne,Ashland Global,9,none
+747,179,Mica,Inde,Ashland Global,30,cruelty-free
+748,179,Mica,Inde,Seppic,61,cruelty-free
+749,180,Huile de rose musquee,Chili,Lonza Group,17,bio
+750,180,Beurre de karite,Burkina Faso,Seppic,8,bio
+751,180,Retinol,Allemagne,Lipoid Kosmetik,28,none
+752,180,Squalane,Espagne,Symrise AG,5,bio
+753,180,Cire d'abeille,France,Croda International,42,none
+754,181,Dioxyde de titane,Finlande,BASF SE,32,none
+755,181,Collagene marin,Norvege,Symrise AG,21,none
+756,181,Silicone dimethicone,Etats-Unis,BASF SE,47,none
+757,182,Huile de coco,Philippines,IFF,32,bio
+758,182,Dioxyde de titane,Finlande,Givaudan,15,none
+759,182,Aloe vera,Mexique,Evonik Industries,14,bio
+760,182,Huile d'argan,Maroc,IFF,25,bio
+761,182,Silicone dimethicone,Etats-Unis,Evonik Industries,9,none
+762,182,Glycerine vegetale,Indonesie,Evonik Industries,5,bio

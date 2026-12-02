@@ -3,3 +3,9 @@ arget/
 .idea/ 
 *.class 
 .DS_Store 
+JDD_SEPHORA
+target/
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+.terraform.lock.hcl
