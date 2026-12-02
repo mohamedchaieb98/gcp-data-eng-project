@@ -9,7 +9,6 @@ on:
 
 permissions:
   contents: read
-  id-token: write
 
 env:
   TF_VAR_FILE: dev.tfvars
@@ -30,9 +29,6 @@ jobs:
           printf '%s' "$GCP_ADC_JSON" > "$RUNNER_TEMP/gcp.json"
           echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/gcp.json" >> "$GITHUB_ENV"
           echo "CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE=$RUNNER_TEMP/gcp.json" >> "$GITHUB_ENV"
-        with:
-          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
-          service_account: ${{ vars.GCP_TF_SA }}
       - uses: hashicorp/setup-terraform@v3
         with:
           terraform_version: 1.9.8
@@ -58,9 +54,6 @@ jobs:
           printf '%s' "$GCP_ADC_JSON" > "$RUNNER_TEMP/gcp.json"
           echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/gcp.json" >> "$GITHUB_ENV"
           echo "CLOUDSDK_AUTH_CREDENTIAL_FILE_OVERRIDE=$RUNNER_TEMP/gcp.json" >> "$GITHUB_ENV"
-        with:
-          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
-          service_account: ${{ vars.GCP_TF_SA }}
       - uses: hashicorp/setup-terraform@v3
         with:
           terraform_version: 1.9.8
